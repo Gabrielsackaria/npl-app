@@ -9,17 +9,17 @@ export default function TabLayout() {
       headerTitleStyle: { fontWeight: 'bold' },
     }}>
       <Tabs.Screen
-        name="index"
+        name="standings"
         options={{
-          title: 'Home',
-          tabBarIcon: ({ color }) => <Ionicons name="home-sharp" size={24} color={color} />,
+          title: 'Standings',
+          tabBarIcon: ({ color }) => <Ionicons name="trophy-sharp" size={24} color={color} />,
         }}
       />
       <Tabs.Screen
-        name="explore"
+        name="fixtures"
         options={{
-          title: 'Explore',
-          tabBarIcon: ({ color }) => <Ionicons name="search-sharp" size={24} color={color} />,
+          title: 'Fixtures',
+          tabBarIcon: ({ color }) => <Ionicons name="calendar-sharp" size={24} color={color} />,
         }}
       />
       <Tabs.Screen
