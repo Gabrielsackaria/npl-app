@@ -1,20 +1,10 @@
-import { Tabs } from 'expo-router';
+import { Stack } from 'expo-router';
 
-export default function TabLayout() {
+export default function RootLayout() {
   return (
-    <Tabs screenOptions={{ headerShown: true }}>
-      <Tabs.Screen
-        name="standings"
-        options={{ title: 'Standings' }}
-      />
-      <Tabs.Screen
-        name="fixtures"
-        options={{ title: 'Fixtures' }}
-      />
-      <Tabs.Screen
-        name="teams"
-        options={{ title: 'Teams' }}
-      />
-    </Tabs>
+    <Stack>
+      <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
+      <Stack.Screen name="modal" options={{ presentation: 'modal' }} />
+    </Stack>
   );
 }
